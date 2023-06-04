@@ -8,3 +8,5 @@ Per guanyar el jugador a d'entrar per la porta final que esta tancada. Per aixo 
 Un dels problemes més importants a l'hora de fer el joc ha estat el disseny del nivell, ja que d'aquest depèn tot el joc. La col·locació de cada porta, cada enemic i cada clau està molt pensada per tal de definir diferents recorreguts que ha de fer el jugador. 
 
 Per altra part, els controls són extremadament simples. Tot es controla amb les fletxes de direcció. Amb la fletxa dreta el personatge es mou cap a la dreta, amb l'esquerra cap a l'esquerra i amb la de dalt el personatge salta. Si es prem Shift el joc és pausa. Mentre el joc està pausat, si es prem Shift el joc es reprèn i si es prem el Space se surt al menú.
+
+Finalment, en el menú principal hi ha el logo del nostre joc, el "Sneak Game", creat en SVG. Si es passa el ratolí per sobre el logo, aquest començarà a girar, en canvi, si es manté pulsat a sobre el logo, aquest anarà reduint el seu tamany al mateix temps que disminueix la seva opacitat fins a desaparèixer.
